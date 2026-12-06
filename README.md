@@ -1,3 +1,10 @@
+> ⚠️ **Archived — pre-RubyLLM historical code.**
+>
+> This project (2023) predates [RubyLLM](https://github.com/corbt/ruby_llm) and the way
+> Ruby apps talk to LLMs today. It is read-only and kept for history.
+> For the current approach see [Nexo](https://github.com/maquina-app/nexo) (agent harness)
+> and [Rails MCP Server](https://github.com/maquina-app/rails-mcp-server).
+
 # LLM Server
 LLM Server is a Ruby Rack API that hosts the `llama.cpp` binary in memory(1) and provides an endpoint for text completion using the configured Language Model (LLM).
 
